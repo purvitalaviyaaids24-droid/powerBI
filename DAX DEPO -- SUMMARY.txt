@@ -1,0 +1,61 @@
+DAX DEPO -- SUMMARY
+
+
+This Power BI dashboard provides a complete analysis of Sales, Profit, Cost, Quantity, and Returns across different Regions, Product Categories, Months, and Customer Segments.
+
+OVERALL PERFORMANCE
+The total sales amount is 848,397 with a total profit of 5,92,950 and total cost of 6,82,625 (approx.). The overall average sales value is 848.40. The total quantity sold is 2,995 units. The overall return status shows "Not Returned".
+
+REGION-WISE ANALYSIS
+The report analyzes five regions: Central, East, North, South, and West.
+
+West region has the highest sales performance.
+
+Central and North regions also contribute significantly.
+
+East and South regions show comparatively moderate sales.
+This helps identify high-performing and low-performing regions.
+
+PRODUCT CATEGORY ANALYSIS
+The dashboard evaluates performance across categories:
+
+Electronics shows strong profit and high quantity sold.
+
+Home Appliances and Books also perform well.
+
+Clothing has moderate performance.
+
+Toys shows lower average sales compared to other categories.
+This analysis helps understand which products generate more revenue and profit.
+
+MONTHLY SALES TREND
+The dashboard displays month-wise sales, cost, and profit.
+
+Sales fluctuate across months.
+
+Some months show higher profit margins.
+
+This helps in identifying seasonal trends and planning future strategies.
+
+SEGMENT-WISE PERFORMANCE
+Sales are divided into Corporate, Retail, and SMB segments.
+
+Retail segment contributes the highest sales and profit.
+
+Corporate segment also performs strongly.
+
+SMB has lower contribution compared to other segments.
+All segments show “Not Returned” status.
+
+KEY INSIGHTS
+
+West region and Retail segment are top performers.
+
+Electronics category generates strong revenue.
+
+Monthly variation indicates possible seasonal impact.
+
+No returned products are reported in the dataset.
+
+CONCLUSION
+This Power BI dashboard provides a clear and structured overview of sales performance across multiple dimensions. It helps in business decision-making by identifying profitable regions, categories, and customer segments, while also tracking monthly trends and overall profitability.
